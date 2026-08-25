@@ -14,6 +14,7 @@
 | [`dashboard-MCP`](https://github.com/DUROV-OS/dashboard-MCP) | Код MCP-коннектора между агентом и дашбордом |
 | [`instagram-MCP`](https://github.com/DUROV-OS/instagram-MCP) | Код MCP-коннектора между агентом и аккаунтом в Instagram |
 | [`cloud-storage`](https://github.com/DUROV-OS/cloud-storage) | Инструкция по подключению к облачному хранилищу и описание проделанной работы |
+| [`durov-cabinet`](https://github.com/DUROV-OS/durov-cabinet) | Рабочее место сотрудника — приложение с 8 ролевыми AI-агентами и Jarvis Gateway. Подробное описание ниже |
 
 ## `backend` — Durov Core
 
